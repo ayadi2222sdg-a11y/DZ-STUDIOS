@@ -1,0 +1,43 @@
+name: Build DZ STUDIOS DEV APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build app
+        run: npm run build
+
+      - name: Sync development configuration
+        run: npx cap sync android --config capacitor.dev.config.json
+
+      - name: Build development APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+
+      - name: Upload development APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: DZ-STUDIOS-DEV-APK
+          path: android/app/build/outputs/apk/debug/*.apk
