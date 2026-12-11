@@ -1,96 +1,59 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
-}
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #f7df1eaa);
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
-}
+:root{font-family:Inter,Arial,sans-serif;color:#f4f2eb;background:#090b0a;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;min-height:100vh;background:#090b0a}
+button,a{-webkit-tap-highlight-color:transparent}
+.app-shell{max-width:1100px;margin:auto;padding:0 25px;overflow:hidden}
+.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}
+.brand{display:flex;align-items:center;gap:11px;color:white;text-decoration:none}
+.brand-mark{width:43px;height:43px;border:1px solid #c6a45b;color:#d9bb78;display:grid;place-items:center;font-family:'Barlow Condensed';font-size:25px;font-weight:900}
+.brand-name{font-size:15px;letter-spacing:2px}
+.brand-name b{color:#d7b66d}
+.brand-name small{display:block;font-size:7px;letter-spacing:2px;color:#85877f;margin-top:4px}
+.menu-btn{background:transparent;color:#d8bd80;border:1px solid #ffffff25;width:42px;height:42px;font-size:20px;border-radius:3px}
+.hero{height:510px;position:relative;display:flex;align-items:center;border-bottom:1px solid #ffffff16;background:radial-gradient(ellipse at 78% 48%,#34442d70,transparent 40%),linear-gradient(110deg,#101612,#0a0c0b 65%);padding:40px 7%;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:35px;width:370px;height:370px;border:1px solid #c4a35a30;border-radius:50%;box-shadow:0 0 0 35px #c4a35a08,0 0 0 75px #c4a35a06}
+.hero-glow{position:absolute;right:12%;top:25%;width:230px;height:230px;background:#b69a4b18;filter:blur(70px)}
+.hero-content{position:relative;z-index:2}
+.eyebrow,.section-kicker{font-size:9px;letter-spacing:3px;color:#c9aa65;font-weight:700}
+.eyebrow i,.coming-note i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b8d18b;margin-right:9px;box-shadow:0 0 12px #b8d18b}
+h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(65px,12vw,112px);line-height:.82;letter-spacing:-2px;margin:27px 0}
+h1 span{color:#d4b46d}
+.hero-desc{font-size:13px;line-height:1.9;color:#a4aaa1}
+.explore-btn{display:inline-flex;align-items:center;gap:28px;margin-top:23px;padding:15px 19px;border:1px solid #c6a45b;color:#e5d4ad;text-decoration:none;font-size:9px;letter-spacing:1.5px;font-weight:800;transition:.25s}
+.explore-btn:hover{background:#c6a45b;color:#111}
+.explore-btn span{font-size:17px}
+.hero-side{position:absolute;right:7%;top:50%;writing-mode:vertical-rl;font-size:8px;letter-spacing:3px;color:#92988d}
+.hero-side span{color:#d1ad62;padding:10px 0}
+.hero-bottom{position:absolute;bottom:20px;left:7%;display:flex;align-items:center;gap:13px;color:#858b81;font-size:8px;letter-spacing:2px}
+.hero-bottom span:first-child{color:#d3b36c}
+.hero-bottom div{width:40px;height:1px;background:#b99c5e}
+.games-section{padding:66px 3% 72px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}
+.section-heading h2{font-family:'Barlow Condensed';font-size:35px;margin:8px 0 0;letter-spacing:1px}
+.section-heading h2 span{color:#d4b46d}
+.project-count{font-size:9px;color:#777f75;letter-spacing:2px}
+.game-card{display:grid;grid-template-columns:1.1fr 1fr;border:1px solid #ffffff20;background:#101411;min-height:270px}
+.game-art{position:relative;min-height:270px;overflow:hidden;background:linear-gradient(160deg,#667d67,#c49b61 55%,#313b32)}
+.game-art:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10140f9c,transparent 65%)}
+.art-sun{position:absolute;width:95px;height:95px;right:20%;top:35px;border-radius:50%;background:#f4d69a;box-shadow:0 0 60px #ffdda4}
+.art-building{position:absolute;left:13%;right:12%;bottom:65px;height:115px;background:linear-gradient(90deg,#202a26,#465449);border:5px solid #d6c59a;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 15px 25px #0008}
+.art-building span{font-family:'Barlow Condensed';font-size:34px;color:#d9bb78;font-weight:900}
+.art-building b{font-size:12px;letter-spacing:3px;color:white}
+.art-road{position:absolute;bottom:0;left:0;right:0;height:45px;background:#252927;border-top:3px solid #c5b58b}
+.art-label,.art-version{position:absolute;bottom:15px;font-size:8px;letter-spacing:2px;color:white}
+.art-label{left:15px}.art-version{right:15px;color:#ead29b}
+.game-info{padding:34px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.game-meta{font-size:8px;letter-spacing:2px;color:#c7a962}
+.game-info h3{font-family:'Barlow Condensed';font-size:37px;margin:14px 0 5px}
+.game-info p{font-size:11px;line-height:1.8;color:#a0a69d;max-width:280px}
+.play-btn{margin-top:18px;padding:14px 22px;background:#c8a75e;border:0;color:#10120f;font-size:10px;font-weight:900;letter-spacing:2px;cursor:pointer}
+.play-btn span{margin-right:8px}
+.play-btn.selected{background:#788e68;color:white}
+.coming-note{font-size:8px;letter-spacing:1.5px;color:#92988e;margin-top:18px}
+.studio-strip{display:flex;justify-content:center;align-items:center;gap:17px;flex-wrap:wrap;padding:25px 0;border-top:1px solid #ffffff16;border-bottom:1px solid #ffffff16;color:#a9a99a;font-size:8px;letter-spacing:2px}
+.studio-strip b{color:#c7a45e}
+footer{display:flex;justify-content:space-between;padding:24px 3%;font-size:8px;letter-spacing:1.5px;color:#737970}
+@media(max-width:650px){.app-shell{padding:0 15px}.hero{height:470px;padding-left:7%}.hero:after{right:-220px}.hero-side{right:4%}.game-card{grid-template-columns:1fr}.game-art{min-height:230px}.game-info{padding:27px 23px}.section-heading h2{font-size:29px}.studio-strip{gap:10px;font-size:7px}footer{font-size:7px}}
