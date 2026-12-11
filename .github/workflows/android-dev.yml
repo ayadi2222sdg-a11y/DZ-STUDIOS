@@ -31,7 +31,7 @@ jobs:
         run: npm run build
 
       - name: Sync development configuration
-        run: npx cap sync android --config capacitor.dev.config.json
+        run: cp capacitor.dev.config.json capacitor.config.json && npx cap sync android
 
       - name: Build development APK
         run: cd android && chmod +x gradlew && ./gradlew assembleDebug
