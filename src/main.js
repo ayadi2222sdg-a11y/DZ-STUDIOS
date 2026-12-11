@@ -1,7 +1,15 @@
 import './style.css'
 
 const app = document.querySelector('#app')
-const photo = 'https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=2000&q=90'
+
+const photos = [
+  'https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1200&q=90',
+  'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1200&q=90',
+  'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=90',
+  'https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=1200&q=90'
+]
+
+const photo = photos[0]
 
 let settings = { sound: true, vibration: true, quality: 'High', language: 'العربية' }
 try {
@@ -17,7 +25,12 @@ app.innerHTML = `
 
   <main class="layout">
     <section class="hero">
-      <img src="${photo}" class="hero-img" alt="Supermarket">
+      <div class="photo-grid">
+        <img src="${photos[0]}" alt="Modern supermarket interior">
+        <img src="${photos[1]}" alt="Supermarket shopping aisles">
+        <img src="${photos[2]}" alt="Fresh supermarket products">
+        <img src="${photos[3]}" alt="Supermarket shopping area">
+      </div>
       <div class="shade"></div>
       <div class="hero-text">
         <div class="eyebrow">DZ STUDIOS ORIGINAL</div>
@@ -26,6 +39,7 @@ app.innerHTML = `
         <div class="status">● PROJECT IN DEVELOPMENT</div>
       </div>
       <div class="hero-caption">A NEW ALGERIAN GAMING EXPERIENCE</div>
+      <div class="hero-tag">FOUR WORLDS. ONE BUSINESS.</div>
     </section>
 
     <aside class="sidebar">
