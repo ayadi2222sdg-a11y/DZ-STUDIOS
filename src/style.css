@@ -78,3 +78,95 @@ button{font:inherit;cursor:pointer}
  .profile,.footer{display:none}.play{margin:0;height:47px}.nav{height:47px}
  .hero-caption{left:6%;font-size:8px}.hero-tag{right:10px;bottom:10px;font-size:7px;padding:8px}
 }
+
+/* DZ SUPERMARKET - PREMIUM VISUAL UPGRADE */
+.hero{
+  border:1px solid #d6b66b88;
+  border-radius:5px;
+  box-shadow:0 25px 80px #000b, inset 0 0 50px #d6b66b12;
+}
+.photo-grid{
+  padding:3px;
+  gap:4px;
+}
+.photo-grid img{
+  filter:brightness(.76) contrast(1.12) saturate(1.12);
+  transition:transform .8s ease,filter .8s ease;
+}
+.photo-grid img:nth-child(2),
+.photo-grid img:nth-child(3),
+.photo-grid img:nth-child(4){
+  border-left:1px solid #d6b66b66;
+}
+.hero:hover .photo-grid img{
+  filter:brightness(.95) contrast(1.08) saturate(1.2);
+}
+.hero:before{
+  content:"DZ • PREMIUM MARKET";
+  position:absolute;
+  z-index:4;
+  top:22px;
+  right:22px;
+  padding:10px 15px;
+  color:#f1d18c;
+  background:#080d0bd9;
+  border:1px solid #d6b66b88;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:2px;
+  backdrop-filter:blur(12px);
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  z-index:1;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(135deg,#d6b66b16,transparent 35%),
+    linear-gradient(0deg,#05080766,transparent 35%);
+  box-shadow:inset 0 0 90px #0008;
+}
+.hero-text{
+  text-shadow:0 4px 22px #000;
+}
+.hero h1 span{
+  text-shadow:0 0 28px #d7ad5d55;
+}
+.sidebar{
+  border-color:#cba45155;
+  box-shadow:0 15px 45px #0007;
+}
+.avatar{
+  box-shadow:0 0 22px #cba45133;
+}
+.play{
+  position:relative;
+  overflow:hidden;
+  transition:filter .2s,transform .2s;
+}
+.play:hover{
+  filter:brightness(1.15);
+  transform:translateY(-2px);
+}
+.nav{
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.nav:hover{
+  transform:translateX(-3px);
+}
+.dialog{
+  border-radius:8px;
+  backdrop-filter:blur(18px);
+}
+@media(max-width:700px){
+  .hero:before{
+    top:12px;
+    right:12px;
+    font-size:7px;
+    padding:8px 10px;
+  }
+  .photo-grid img{
+    filter:brightness(.82) contrast(1.08) saturate(1.08);
+  }
+}

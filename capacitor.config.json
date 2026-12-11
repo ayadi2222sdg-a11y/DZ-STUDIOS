@@ -1,5 +1,9 @@
 {
   "appId": "com.dz.studios",
-  "appName": "DZ STUDIOS",
-  "webDir": "dist"
+  "appName": "DZ STUDIOS DEV",
+  "webDir": "dist",
+  "server": {
+    "url": "http://127.0.0.1:5173",
+    "cleartext": true
+  }
 }
